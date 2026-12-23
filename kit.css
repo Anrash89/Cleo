@@ -1,0 +1,43 @@
+
+  :root[data-font-pair="manrope-inter"] {
+    --font-family-display: "Manrope", sans-serif;
+    --font-family-sans: "Inter", sans-serif;
+    --font-weight-display: 800;
+  }
+
+:root {
+--space-0:0px;
+--space-px:1px;
+--space-1:4px;
+--space-2:8px;
+--space-3:12px;
+--space-4:16px;
+--space-5:20px;
+--space-6:24px;
+--space-8:32px;
+--space-10:40px;
+--space-12:48px;
+--space-16:64px;
+--space-20:80px;
+--space-24:96px;
+--duration-instant:0ms;
+--duration-fast:100ms;
+--duration-normal:200ms;
+--duration-slow:300ms;
+--duration-slower:500ms;
+--duration-release:650ms;
+--duration-spinner:1600ms;
+--duration-spinner-reduced:3200ms;
+--duration-toast:5000ms;
+--easing-spring-press:linear(0, 0.091, 0.28, 0.483, 0.66, 0.796, 0.891, 0.953, 0.988, 1.007, 1.014, 1.015, 1.013, 1.01, 1.007, 1.005, 1);
+--easing-spring-release:linear(0, 0.075, 0.255, 0.478, 0.698, 0.886, 1.025, 1.114, 1.156, 1.162, 1.143, 1.11, 1.073, 1.039, 1.01, 0.99, 0.979, 0.974, 0.974, 0.978, 0.984, 0.99, 0.995, 0.999, 1.002, 1.004, 1.004, 1.004, 1);
+--radius-0:0px;
+--radius-1:4px;
+--radius-2:8px;
+--radius-3:12px;
+--radius-4:16px;
+--radius-5:20px;
+--radius-6:24px;
+--radius-8:32px;
+--radius-full:999px;
+}
